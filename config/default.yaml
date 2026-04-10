@@ -1,0 +1,18 @@
+dataset:
+  image_size: 224
+  metadata_filename: train.csv
+  processed_data_dir: data/processed
+  raw_data_dir: data/raw
+model:
+  backbone: mobilenet_v2
+  pretrained: true
+paths:
+  best_model_name: best_model.pth
+  model_save_dir: outputs/models
+  plots_save_dir: outputs/plots
+  predictions_dir: outputs/predictions
+training:
+  batch_size: 8
+  epochs: 5
+  learning_rate: 0.001
+  num_classes: 5
